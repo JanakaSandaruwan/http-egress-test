@@ -26,5 +26,5 @@ t 'B3 POST with body and proxy-style headers' 200 $H -d 'a=b' $P:8080/
 echo "-- HTTPS"
 t 'C1 POST with body'                         405 -d 'a=b' https://example.com/
 echo "-- request headers as the server sees them on port 80"
-curl -s -m 8 http://httpbin.org/headers
+curl -s -m 8 http://httpbingo.org/headers | tr -d '\n '; echo
 echo "END2 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
